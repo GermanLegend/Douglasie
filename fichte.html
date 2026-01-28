@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Die Buche - Mutter des Waldes</title>
+    <meta name="description" content="Umfassende Informationen über die Rotbuche: Eigenschaften, ökologische Bedeutung und technische Daten.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'forest-green': '#3d633d', // Etwas weicheres Buchengrün
+                        'pine-green': '#4e7a4e',
+                        'wood-brown': '#a68966',
+                        'bark-dark': '#4a3f35', // Typische Buchenrindenfarbe
+                        'leaf-yellow': '#d4a373'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'serif': ['Merriweather', 'Georgia', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .content-section { background: linear-gradient(135deg, #fdfbf7 0%, #f2f4f2 100%); }
+        .highlight-box { border-left: 4px solid #3d633d; background-color: rgba(61, 99, 61, 0.05); }
+        .stat-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .stat-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50 font-sans">
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-2 mb-4 md:mb-0">
+                    <div class="w-8 h-8 bg-forest-green rounded-full"></div>
+                    <h1 class="text-2xl font-bold text-bark-dark">Buchen-Portal</h1>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="index.html" class="text-wood-brown hover:text-forest-green font-medium transition-colors">Douglasie</a>
+                    <a href="#info" class="text-wood-brown hover:text-forest-green font-medium transition-colors">Infos</a>
+                    <a href="#data" class="text-wood-brown hover:text-forest-green font-medium transition-colors">Daten</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="relative overflow-hidden bg-bark-dark/10">
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/1920/600?random=2" alt="Buchenwald" class="w-full h-full object-cover opacity-40" />
+        </div>
+        <div class="container mx-auto px-4 py-16 relative z-10 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-bark-dark mb-4 font-serif">Die Rotbuche</h1>
+            <p class="text-xl text-gray-700 mb-8">Fagus sylvatica - Die wichtigste Laubbaumart unserer Wälder</p>
+            <div class="inline-flex items-center space-x-2 bg-white/80 px-6 py-3 rounded-full shadow-lg">
+                <span class="text-forest-green font-semibold">🍃 Die "Mutter des Waldes" im Porträt</span>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <section id="info" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-1 bg-forest-green mr-4"></div>
+                <h2 class="text-3xl font-bold text-bark-dark font-serif">Beschreibung</h2>
+            </div>
+            
+            <div class="content-section rounded-2xl p-8 mb-8">
+                <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                    Die <strong class="text-forest-green">Rotbuche (Fagus sylvatica)</strong> ist ohne Zweifel der bedeutendste Laubbaum Mitteleuropas. Ohne den Einfluss des Menschen wäre Deutschland heute zu großen Teilen ein reiner Buchenwald. Sie wird oft als „Mutter des Waldes“ bezeichnet, da sie durch ihr dichtes Blätterdach das Waldklima reguliert.
+                </p>
+                
+                <div class="highlight-box p-6">
+                    <h3 class="text-xl font-bold text-bark-dark mb-3">Merkmale</h3>
+                    <p class="text-gray-700">
+                        Das auffälligste Merkmal ist die <strong class="text-pine-green">glatte, silbergraue Rinde</strong>, die selbst im hohen Alter kaum Risse bildet. Ihre Blätter sind oval, leicht gewellt und zeigen im Herbst eine prächtige goldgelbe bis rotbraune Färbung. Die Früchte, die sogenannten **Bucheckern**, sind eine wichtige Nahrungsquelle für Waldtiere.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="data" class="mb-16">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-1 bg-forest-green mr-4"></div>
+                <h2 class="text-3xl font-bold text-bark-dark font-serif">Technische Daten</h2>
+            </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden grid grid-cols-1 md:grid-cols-2">
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold text-bark-dark mb-6">Wachstum</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between border-b pb-2"><span>Maximale Höhe:</span><span class="font-bold">30-45 m</span></div>
+                        <div class="flex justify-between border-b pb-2"><span>Lebensdauer:</span><span class="font-bold">250-300 Jahre</span></div>
+                        <div class="flex justify-between border-b pb-2"><span>Schattenverträglichkeit:</span><span class="font-bold">Sehr hoch</span></div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8">
+                    <h3 class="text-2xl font-bold text-bark-dark mb-6">Holz</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between border-b pb-2"><span>Rohdichte:</span><span class="font-bold">710 kg/m³</span></div>
+                        <div class="flex justify-between border-b pb-2"><span>Härte:</span><span class="font-bold">Sehr hart</span></div>
+                        <div class="flex justify-between border-b pb-2"><span>Verwendung:</span><span class="font-bold">Möbel, Parkett</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-bark-dark text-white py-12 text-center">
+        <p>© 2024 Wald-Informationsportal</p>
+    </footer>
+</body>
+</html>
